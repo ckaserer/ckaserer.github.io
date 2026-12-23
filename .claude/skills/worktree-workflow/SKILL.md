@@ -65,7 +65,7 @@ For the PR description content and `gh pr create` invocation, use the `open-pull
 
 ## Cleanup After Merge
 
-Once the PR is merged and the worktree is clean: `git worktree remove <path>`, then delete the branch.
+Once the PR is merged, check that nothing is uncommitted (`git status`) or unpushed (`git log origin/<branch>..HEAD`), then `git worktree remove <path>` and delete the branch.
 
 ## Troubleshooting
 

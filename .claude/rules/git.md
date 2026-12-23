@@ -46,7 +46,7 @@ Scope is optional; use `cv`, `hero`, `ci`, `config`, etc.
 
 ## Standard Workflow
 
-1. Create a worktree from `origin/main` (`git worktree add -b <branch> .claude/worktrees/<name> origin/main`) —
+1. Create a worktree from `origin/main` (`git fetch origin`, then `git worktree add -b <branch> .claude/worktrees/<name> origin/main`) —
    required both to keep `main` clean ([ADR 2026-09-15: Trunk-based development with squash merge](../../docs/adr/2026-09-15-trunk-based-development-squash-merge.md))
    and to isolate concurrent agent sessions from racing on the same `.git`
    index ([ADR 2026-09-13: Git worktrees for agent isolation](../../docs/adr/2026-09-13-git-worktrees-for-agent-isolation.md))
