@@ -221,6 +221,13 @@
   ],
   "education": [
     {
+      "institution": "WU Executive Academy, Vienna University of Economics and Business",
+      "degree": "Executive MBA, Digital Transformation & Data Science",
+      "start": "Oct 2026",
+      "end": "2028 (expected)",
+      "inProgress": true
+    },
+    {
       "institution": "Republic of Austria",
       "degree": "Ingenieur (Ing.), Information Technology",
       "start": "",
