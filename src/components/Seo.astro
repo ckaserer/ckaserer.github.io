@@ -55,10 +55,15 @@ const jsonLd = {
     name: cv.experience[0]?.company,
     url: cv.experience[0]?.url || undefined,
   },
-  alumniOf: cv.education.map((edu) => ({
+  alumniOf: cv.education.filter((edu) => !edu.inProgress).map((edu) => ({
     '@type': 'EducationalOrganization',
     name: edu.institution,
     description: edu.degree,
+  })),
+  // A running degree is an affiliation, not alumni status.
+  affiliation: cv.education.filter((edu) => edu.inProgress).map((edu) => ({
+    '@type': 'EducationalOrganization',
+    name: edu.institution,
   })),
   hasOccupation: workExperience,
   hasCredential: cv.certifications.map((c) => ({
